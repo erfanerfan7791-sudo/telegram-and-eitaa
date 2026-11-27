@@ -1,0 +1,15 @@
+
+{
+  "name": "eitaa-telegram-bridge",
+  "version": "1.0.0",
+  "description": "Simple Eitaa Telegram bridge",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "telegraf": "^4.16.3",
+    "helmet": "^8.0.0"
+  }
+}
